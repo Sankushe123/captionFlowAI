@@ -1,117 +1,112 @@
 # 🎬 CaptionFlow AI
 
-> AI-powered video caption generation and editing platform for creators, businesses, and social media teams.
+> AI-powered video caption generation and editing platform built using MERN, GraphQL, AI transcription, and FFmpeg.
 
 CaptionFlow AI helps creators automatically generate captions from video clips, customize subtitle styles, and export production-ready videos optimized for Instagram Reels, YouTube Shorts, TikTok, podcasts, and marketing content.
 
 ---
 
-# 🚀 Live Demo
-
-Frontend: Coming Soon  
-Backend API: Coming Soon
-
----
-
-# ✨ Key Features
+# 🚀 Features
 
 ## 🎥 Video Upload
 - Upload MP4, MOV, and short-form videos
 - Drag & drop upload support
-- Cloud-based media storage
+- Secure cloud storage
 - Upload progress tracking
 
 ---
 
 ## 🤖 AI Caption Generation
-- Automatic speech-to-text transcription
-- AI-powered subtitle generation
-- Timestamp synchronization
+- AI speech-to-text transcription
+- Automatic subtitle timing
 - Multi-language caption support
+- Real-time caption processing
 
 ---
 
 ## ✍️ Advanced Caption Editor
-- Edit subtitle text in real time
-- Modify caption timings
-- Split and merge subtitles
+- Edit subtitle text
+- Modify timings
+- Split and merge captions
 - Timeline-based editing
-- Live video preview
+- Live subtitle preview
 
 ---
 
-## 🎨 Modern Caption Styles
+## 🎨 Caption Styling
 - TikTok-style captions
-- Podcast subtitles
 - YouTube Shorts captions
-- Animated captions
+- Podcast subtitle styles
 - Custom fonts and colors
-- Emoji support
 - Highlighted keywords
+- Emoji captions
+- Animated subtitles
 
 ---
 
-## ⚡ Video Processing Engine
-- FFmpeg-based rendering
-- Burn captions directly into videos
+## ⚡ Video Rendering Engine
+- FFmpeg-powered rendering
+- Burn subtitles directly into videos
 - HD export support
-- Optimized rendering pipeline
-
----
-
-## ☁️ Production-Level Architecture
-- Scalable backend services
-- Queue-based video processing
-- Cloud media storage
-- Secure authentication
-- Optimized for high-volume rendering
+- Optimized processing pipeline
 
 ---
 
 # 🏗️ Tech Stack
 
 ## Frontend
+- React.js
 - Next.js
 - TypeScript
 - Tailwind CSS
+- Apollo Client
 - Zustand
-- ShadCN UI
+
+---
 
 ## Backend
 - Node.js
-- Express.js / Fastify
-- PostgreSQL
-- Prisma ORM
+- Express.js
+- GraphQL
+- Apollo Server
+- MongoDB
+- Mongoose
 - Redis
 - BullMQ
+
+---
 
 ## AI & Video Processing
 - OpenAI Whisper
 - FFmpeg
 
+---
+
 ## Cloud & Deployment
 - AWS S3
 - Docker
 - Vercel
-- Railway / AWS ECS
+- Railway / AWS
 
 ---
 
 # 🧠 System Architecture
 
 ```text
-Client (Next.js)
-       ↓
-API Gateway
-       ↓
-Authentication Service
-       ↓
-Video Upload Service
-       ↓
-AI Caption Generator
-       ↓
-Caption Processing Queue
-       ↓
+Frontend (Next.js)
+        ↓
+Apollo Client
+        ↓
+GraphQL API Server
+        ↓
+Authentication Layer
+        ↓
+MongoDB Database
+        ↓
+Queue Processing (BullMQ)
+        ↓
+AI Caption Service
+        ↓
 FFmpeg Rendering Workers
-       ↓
-Cloud Storage (AWS S3)
+        ↓
+AWS S3 Storage
